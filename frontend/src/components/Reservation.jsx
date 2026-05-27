@@ -19,7 +19,7 @@ const Reservation = () => {
 
   try {
     const response = await axios.post(
-      "http://localhost:3000/api/v1/reservation/send",
+      "/.netlify/functions/reservation",
       { firstName, lastName, email, phone, date, time },
       {
         headers: {
